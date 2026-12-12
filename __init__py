@@ -1,7 +1,6 @@
 '''
 __init__() is a Constructor that is called automatically when an object is created . 
 It is Used to Initialize object attributes and can accept parameter.
-self : This Parameter Holds the Object that has been Created .
 '''
 
 class Student:
